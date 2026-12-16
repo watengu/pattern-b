@@ -35,6 +35,7 @@ export default function RootLayout({
       <body>
         {children}
         <Analytics />
+        <script async src="https://jttfiwlnhxqfercswfvg.supabase.co/functions/v1/app-analytics/beacon.js" data-app="promo-board"></script>
       </body>
     </html>
   );
